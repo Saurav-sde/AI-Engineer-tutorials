@@ -1,0 +1,24 @@
+{
+  "name": "01_resume_analyzer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npm run build && npm run start"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mammoth": "^1.13.0",
+    "openai": "^7.69.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.6.7"
+  }
+}
