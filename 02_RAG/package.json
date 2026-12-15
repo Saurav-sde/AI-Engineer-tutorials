@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.20.0",
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.1"
+  },
+  "name": "02_rag",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/03_qdrant.js",
+    "dev": "npm run build && npm run start"
+  },
+  "keywords": [],
+  "type": "module"
+}
